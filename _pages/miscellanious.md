@@ -18,3 +18,9 @@ Here's some other miscellanious stuff about me:
 - I owe a great deal to Boston University's undergraduate philosophy association and to their student journal of philosophy, Arche, for supporting my personal development. 
 - Why two middle names? My mother is Filipina; in the Phillipines people have a first middle name similar to Anglo middle names, and take their mother's maiden name as a second. Oddly, most former Spanish colonies don't do this, but Lusosphere countries do. 
 - Things I enjoy doing (that make me look respectible): playing softball, going to Toronto Blue Jays games, walking in High Park, making funny sounds at wild animals, annoying my brothers.
+
+---
+
+<p class="text-muted small">
+  &copy; Copyright {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}. {{ site.footer_text }}
+</p>

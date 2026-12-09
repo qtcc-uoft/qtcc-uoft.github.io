@@ -46,7 +46,7 @@ repo_trophies:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 search_enabled: true
 socials_in_search: true
 posts_in_search: true
@@ -179,6 +179,9 @@ exclude:
   - purgecss.config.js
   - README.md
   - readme_preview/
+  - serve.ps1
+  - serve.cmd
+  - assets/jupyter/ # unused template demo; converting it needs a local Jupyter install
   - vendor
   - _pages/profiles.md
   - _pages/books.md
@@ -247,8 +250,8 @@ jekyll-archives:
   books:
     enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
 
-display_tags: ["formatting", "images", "links", "math", "code", "blockquotes"] # these tags will be displayed on the front page of your blog
-display_categories: ["external-services"] # these categories will be displayed on the front page of your blog
+display_tags: [] # these tags will be displayed on the front page of your blog
+display_categories: ["ml", "rl", "grad_school", "sports"] # these categories will be displayed on the front page of your blog
 
 # -----------------------------------------------------------------------------
 # Jekyll Scholar

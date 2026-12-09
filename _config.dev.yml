@@ -1,0 +1,9 @@
+# Local preview overrides, layered on top of _config.yml by serve.ps1.
+# Not used by the GitHub Pages deploy.
+
+url: http://localhost:4000
+
+# ImageMagick isn't installed locally (and Windows has its own `convert.exe`),
+# so skip responsive image generation; images still render at full size.
+imagemagick:
+  enabled: false
