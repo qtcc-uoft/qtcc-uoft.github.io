@@ -30,7 +30,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/miscellanious/";
           },
-        },{id: "post-reflections-on-rlc-2025",
+        },{id: "post-reflections-on-corl-2026",
+        
+          title: "Reflections on CoRL 2026",
+        
+        description: "Everything is bigger in Texas",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/corl-reflections/";
+          
+        },
+      },{id: "post-reflections-on-rlc-2025",
         
           title: "Reflections on RLC 2025",
         
